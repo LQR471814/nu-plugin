@@ -9,7 +9,7 @@ import (
 	"github.com/google/go-cmp/cmp"
 	"go.etcd.io/bbolt"
 
-	"github.com/ainvaltin/nu-plugin"
+	"github.com/LQR471814/nu-plugin"
 )
 
 func Test_compilePath(t *testing.T) {

@@ -10,7 +10,7 @@ import (
 
 	"go.etcd.io/bbolt"
 
-	"github.com/ainvaltin/nu-plugin"
+	"github.com/LQR471814/nu-plugin"
 )
 
 type boltValues iter.Seq2[boltValue, error]

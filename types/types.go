@@ -9,7 +9,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/ainvaltin/nu-plugin/internal/mpack"
+	"github.com/LQR471814/nu-plugin/internal/mpack"
 
 	"github.com/vmihailenco/msgpack/v5"
 	"github.com/vmihailenco/msgpack/v5/msgpcode"
@@ -22,7 +22,7 @@ It corresponds to the Rust nu-protocol [enum Type].
 
 Constructor functions (ie [String], [Int],...) are used to create Type instance.
 
-[Values]: https://pkg.go.dev/github.com/ainvaltin/nu-plugin#Value
+[Values]: https://pkg.go.dev/github.com/LQR471814/nu-plugin#Value
 [enum Type]: https://docs.rs/nu-protocol/latest/nu_protocol/enum.Type.html
 */
 type Type interface {

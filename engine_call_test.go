@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/ainvaltin/nu-plugin"
-	"github.com/ainvaltin/nu-plugin/syntaxshape"
+	"github.com/LQR471814/nu-plugin"
+	"github.com/LQR471814/nu-plugin/syntaxshape"
 )
 
 // example of a command which sends list stream as a input to closure

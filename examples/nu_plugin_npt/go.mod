@@ -1,8 +1,8 @@
-module github.com/ainvaltin/nu-plugin/examples/nu_plugin_npt
+module github.com/LQR471814/nu-plugin/examples/nu_plugin_npt
 
 go 1.25.1
 
-require github.com/ainvaltin/nu-plugin v0.0.0-20260412125856-250783cdf17f
+require github.com/LQR471814/nu-plugin v0.0.0-20260412125856-250783cdf17f
 
 require (
 	github.com/stretchr/testify v1.11.0 // indirect

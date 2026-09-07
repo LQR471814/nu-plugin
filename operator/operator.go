@@ -1,7 +1,7 @@
 /*
 Package operator defines Operator type and constants for Nu Custom Value support.
 
-It is used by the [github.com/ainvaltin/nu-plugin] to support implementing CustomValue.
+It is used by the [github.com/LQR471814/nu-plugin] to support implementing CustomValue.
 */
 package operator
 

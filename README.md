@@ -1,4 +1,4 @@
-[![Go Reference](https://pkg.go.dev/badge/github.com/ainvaltin/nu-plugin.svg)](https://pkg.go.dev/github.com/ainvaltin/nu-plugin)
+[![Go Reference](https://pkg.go.dev/badge/github.com/LQR471814/nu-plugin.svg)](https://pkg.go.dev/github.com/LQR471814/nu-plugin)
 
 # Nushell Plugin
 
@@ -28,6 +28,6 @@ Example projects outside this repository, ie not those in the examples directory
 - [bolt database](https://github.com/ainvaltin/nu_plugin_boltdb) operations.
 
 To discover more projects using this package see the 
-[dependents reported by GitHub](https://github.com/ainvaltin/nu-plugin/network/dependents)
+[dependents reported by GitHub](https://github.com/LQR471814/nu-plugin/network/dependents)
 and 
-[importers reported by go package registry](https://pkg.go.dev/github.com/ainvaltin/nu-plugin?tab=importedby).
+[importers reported by go package registry](https://pkg.go.dev/github.com/LQR471814/nu-plugin?tab=importedby).

@@ -1,7 +1,7 @@
 /*
 Package syntaxshape defines type and functions to describe Nu syntax shapes.
 
-It is used by the [github.com/ainvaltin/nu-plugin] to define Plugin signature.
+It is used by the [github.com/LQR471814/nu-plugin] to define Plugin signature.
 */
 package syntaxshape
 

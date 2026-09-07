@@ -9,7 +9,7 @@ import (
 	"github.com/vmihailenco/msgpack/v5"
 	"github.com/vmihailenco/msgpack/v5/msgpcode"
 
-	"github.com/ainvaltin/nu-plugin/operator"
+	"github.com/LQR471814/nu-plugin/operator"
 )
 
 /*

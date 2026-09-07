@@ -10,8 +10,8 @@ import (
 
 	"go.etcd.io/bbolt"
 
-	"github.com/ainvaltin/nu-plugin"
-	"github.com/ainvaltin/nu-plugin/operator"
+	"github.com/LQR471814/nu-plugin"
+	"github.com/LQR471814/nu-plugin/operator"
 )
 
 const (

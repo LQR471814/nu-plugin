@@ -13,7 +13,7 @@ import (
 	"github.com/google/go-cmp/cmp"
 	"github.com/vmihailenco/msgpack/v5"
 
-	"github.com/ainvaltin/nu-plugin/types"
+	"github.com/LQR471814/nu-plugin/types"
 )
 
 func Test_Plugin_Run(t *testing.T) {
