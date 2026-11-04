@@ -85,5 +85,5 @@ const (
 	format_mpack = "\x07msgpack"
 
 	protocol_name    = "nu-plugin"
-	protocol_version = "0.115.1"
+	protocol_version = "0.116.1"
 )
